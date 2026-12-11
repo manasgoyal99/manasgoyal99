@@ -11,7 +11,7 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 - 🔭 Currently building: Movie Recommendation System and Stock Price Prediction
 - 🌱 Currently learning: LLMs and RAG chatbots
 - 📫 Email: manasgoyal99@gmail.com
-- 💼 LinkedIn: [your LinkedIn link]
+- 💼 LinkedIn: https://www.linkedin.com/in/manas-goyal-08ba4b352/
 
 ---
 
@@ -45,4 +45,5 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 
 ## 📫 Let's Connect
 - Email: manasgoyal99@gmail.com
-- LinkedIn: [your LinkedIn link]
+- LinkedIn:https://www.linkedin.com/in/manas-goyal-08ba4b352/
+- 
