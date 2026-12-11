@@ -1,28 +1,48 @@
 # Hi, I'm Manas Goyal 👋
 
-### Gen AI & Machine Learning Developer | Python | Learning to build AI-powered apps
+### Gen AI & Machine Learning Developer | Python | Flask | Streamlit
 
-I'm currently learning Generative AI and Machine Learning, and I build projects that solve real problems using Python.
+I'm learning Generative AI and building Machine Learning projects that solve real problems.
 
-## 🛠️ Skills
-- **Languages:** Python
-- **Data:** Pandas, NumPy, Matplotlib
-- **Machine Learning:** Scikit-learn (K-Means, DBSCAN, Hierarchical Clustering)
-- **Deep Learning:** LSTM (Time Series)
-- **Web & Apps:** Flask, HTML, CSS, Streamlit
-- **Tools:** Git, GitHub, VS Code
+---
 
-## 🚀 Projects
-- **Movie Recommendation System:** Clustering based movie recommender on TMDB dataset
-- **Stock Price Prediction:** LSTM model with a Streamlit dashboard
-- **MediQueue:** Hospital queue management web app (Flask + OOP)
-- **ShopGenius AI:** Shopping web app with Flask and Pandas
-- **Jarvis:** Python voice assistant
+## 🧑‍💻 About Me
+- 🎓 Gen AI course at Excellence Technology
+- 🔭 Currently building: Movie Recommendation System and Stock Price Prediction
+- 🌱 Currently learning: LLMs and RAG chatbots
+- 📫 Email: manasgoyal99@gmail.com
+- 💼 LinkedIn: [your LinkedIn link]
 
-## 🎯 Currently Focusing On
-- Generative AI and LLM applications
-- RAG (Retrieval-Augmented Generation) chatbots
+---
 
-## 📫 Connect with me
+## 🛠️ Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+| Project | Description | Tech |
+|---|---|---|
+| 🎬 Movie Recommendation System | Clustering based movie recommender on TMDB dataset | K-Means, DBSCAN, Pandas |
+| 📈 Stock Price Prediction | LSTM model with a Streamlit dashboard | LSTM, Streamlit, yfinance |
+| 🏥 MediQueue | Hospital queue management web app | Flask, HTML, CSS, OOP |
+| 🛍️ ShopGenius AI | Shopping web app | Flask, Pandas |
+| 🎙️ Jarvis | Python voice assistant | Python |
+
+---
+
+## 📊 GitHub Stats
+![Manas's GitHub stats](https://github-readme-stats.vercel.app/api?username=manasgoyal99&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manasgoyal99&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Let's Connect
 - Email: manasgoyal99@gmail.com
-- LinkedIn: [LinkedIn link]
+- LinkedIn: [your LinkedIn link]
