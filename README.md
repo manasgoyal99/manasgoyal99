@@ -32,16 +32,9 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 |  [AI Voice Studio](https://github.com/manasgoyal99/AI_Voice_Studio) | AI based voice application | Python |
 |  [MediQueue](https://github.com/manasgoyal99/mediqueue_project) | Hospital queue management web app | Flask, HTML, CSS, OOP |
 |  [EDA Sales Dashboard](https://github.com/manasgoyal99/EDA-Sales-Dashboard) | Exploratory data analysis of sales data | Pandas, Matplotlib |
-|  Movie Recommendation System | Clustering based movie recommender on TMDB dataset | K-Means, DBSCAN, Pandas |
-|  Stock Price Prediction | LSTM model with a Streamlit dashboard | LSTM, Streamlit, yfinance |
-|  ShopGenius AI | Shopping web app | Flask, Pandas |
-
----
-
-##  GitHub Stats
-![Manas's GitHub stats](https://github-readme-stats.vercel.app/api?username=manasgoyal99&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manasgoyal99&layout=compact&theme=tokyonight)
-
+| [Movie Recommendation System](https://github.com/manasgoyal99/movie_recommendation_system) | Clustering based movie recommender on TMDB dataset | K-Means,     DBSCAN, Pandas |
+| [House Price Prediction](https://github.com/manasgoyal99/House-Price-Prediction) | Machine learning project using Linear Regression and Streamlit | Scikit-learn, Streamlit |
+| [Insurance Charges Prediction](https://github.com/manasgoyal99/Insurance_Charges_Prediction) | Insurance charges prediction using Ridge and Lasso Regression | Scikit-learn, Pandas |
 ---
 
 ##  Let's Connect
