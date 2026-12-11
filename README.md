@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Manas Goyal 👋
 
-<!--
-**manasgoyal99/manasgoyal99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Gen AI & Machine Learning Developer | Python | Learning to build AI-powered apps
 
-Here are some ideas to get you started:
+I'm currently learning Generative AI and Machine Learning, and I build projects that solve real problems using Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Languages:** Python
+- **Data:** Pandas, NumPy, Matplotlib
+- **Machine Learning:** Scikit-learn (K-Means, DBSCAN, Hierarchical Clustering)
+- **Deep Learning:** LSTM (Time Series)
+- **Web & Apps:** Flask, HTML, CSS, Streamlit
+- **Tools:** Git, GitHub, VS Code
+
+## 🚀 Projects
+- **Movie Recommendation System:** Clustering based movie recommender on TMDB dataset
+- **Stock Price Prediction:** LSTM model with a Streamlit dashboard
+- **MediQueue:** Hospital queue management web app (Flask + OOP)
+- **ShopGenius AI:** Shopping web app with Flask and Pandas
+- **Jarvis:** Python voice assistant
+
+## 🎯 Currently Focusing On
+- Generative AI and LLM applications
+- RAG (Retrieval-Augmented Generation) chatbots
+
+## 📫 Connect with me
+- Email: manasgoyal99@gmail.com
+- LinkedIn: [LinkedIn link]
