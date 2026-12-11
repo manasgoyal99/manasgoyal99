@@ -8,10 +8,9 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 
 ##  About Me
 -  Gen AI course at Excellence Technology
--  Currently building: AI Voice Studio and Stock Price Prediction
--  Currently learning: LLMs and RAG chatbots
+-  Currently building: machine learning project
+-  Currently learning: deep learning and gen ai
 -  Email: manasgoyal99@gmail.com
--  Phone: 9812240561
 -  LinkedIn: [Manas Goyal](https://www.linkedin.com/in/manas-goyal-08ba4b352/)
 
 ---
@@ -47,5 +46,4 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 
 ##  Let's Connect
 - Email: manasgoyal99@gmail.com
-- Phone: 9812240561
 - LinkedIn: [Manas Goyal](https://www.linkedin.com/in/manas-goyal-08ba4b352/)
