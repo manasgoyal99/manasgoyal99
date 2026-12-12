@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="portfolio.png" width="100%" alt="Manas Goyal Portfolio Website"/>
+  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
+    <img src="https://image.thum.io/get/width/1280/crop/720/https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/" width="100%" alt="Manas Goyal Portfolio Website"/>
+  </a>
 </p>
 
 <h1 align="center">👋 Hi, I'm Manas Goyal</h1>
