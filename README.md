@@ -1,3 +1,18 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Manas%20Goyal&fontSize=60&fontColor=ffffff&desc=Gen%20AI%20%26%20ML%20Developer&descAlignY=65" width="100%"/>
+</p>
+
+<p align="center">
+  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/manas-goyal-08ba4b352/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:manasgoyal99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
+    <img src="assets/portfolio.png" width="100%" alt="Manas Goyal Portfolio Website"/>
+  </a>
+</p>
 # 👋 Hi, I'm Manas Goyal
 
 <p align="center">
