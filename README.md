@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Manas%20Goyal&fontSize=60&fontColor=ffffff&desc=Gen%20AI%20%26%20ML%20Developer&descAlignY=65" width="100%"/>
+  <img src="portfolio.png" width="100%" alt="Manas Goyal Portfolio Website"/>
 </p>
+
+<h1 align="center">👋 Hi, I'm Manas Goyal</h1>
 
 <p align="center">
   <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
@@ -8,28 +10,9 @@
   <a href="mailto:manasgoyal99@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<p align="center">
-  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
-    <img src="assets/portfolio.png" width="100%" alt="Manas Goyal Portfolio Website"/>
-  </a>
-</p>
-# 👋 Hi, I'm Manas Goyal
+<h3 align="center">Gen AI & Machine Learning Developer | Python | Flask | Streamlit</h3>
 
-<p align="center">
-  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
-    <img src="YOUR_PORTFOLIO_SCREENSHOT_URL" width="100%" alt="Manas Goyal Portfolio Website"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
-    <strong>🌐 VISIT MY LIVE PORTFOLIO</strong>
-  </a>
-</p>
-
-### Gen AI & Machine Learning Developer | Python | Flask | Streamlit
-
-I'm learning Generative AI and building Machine Learning projects that solve real problems.
+<p align="center">I'm learning Generative AI and building Machine Learning projects that solve real problems.</p>
 
 ---
 
