@@ -1,8 +1,16 @@
 # 👋 Hi, I'm Manas Goyal
 
-# 🌐 My Personal Portfolio
+<p align="center">
+  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
+    <img src="YOUR_PORTFOLIO_SCREENSHOT_URL" width="100%" alt="Manas Goyal Portfolio Website"/>
+  </a>
+</p>
 
-🚀 **Explore my portfolio:** [Visit My Portfolio](PASTE_YOUR_VERCEL_LINK_HERE)
+<p align="center">
+  <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
+    <strong>🌐 VISIT MY LIVE PORTFOLIO</strong>
+  </a>
+</p>
 
 ### Gen AI & Machine Learning Developer | Python | Flask | Streamlit
 
@@ -28,7 +36,6 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
@@ -37,11 +44,11 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 | Project | Description | Tech |
 |---|---|---|
 | [AI Voice Studio](https://github.com/manasgoyal99/AI_Voice_Studio) | AI based voice application | Python |
-| [MediQueue](https://github.com/manasgoyal99/mediqueue_project) | Hospital queue management web app | Flask, HTML, CSS, OOP |
-| [EDA Sales Dashboard](https://github.com/manasgoyal99/EDA-Sales-Dashboard) | Exploratory data analysis of sales data | Pandas, Matplotlib |
-| [Movie Recommendation System](https://github.com/manasgoyal99/movie_recommendation_system) | Clustering based movie recommender on TMDB dataset | K-Means, DBSCAN, Pandas |
-| [House Price Prediction](https://github.com/manasgoyal99/House-Price-Prediction) | Machine learning project using Linear Regression and Streamlit | Scikit-learn, Streamlit |
-| [Insurance Charges Prediction](https://github.com/manasgoyal99/Insurance_Charges_Prediction) | Insurance charges prediction using Ridge and Lasso Regression | Scikit-learn, Pandas |
+| [MediQueue](https://github.com/manasgoyal99/mediqueue_project) | Hospital queue management | Flask |
+| [EDA Sales Dashboard](https://github.com/manasgoyal99/EDA-Sales-Dashboard) | Sales data analysis | Pandas |
+| [Movie Recommendation System](https://github.com/manasgoyal99/movie_recommendation_system) | Movie recommendation | K-Means, DBSCAN |
+| [House Price Prediction](https://github.com/manasgoyal99/House-Price-Prediction) | House price prediction | Scikit-learn |
+| [Insurance Charges Prediction](https://github.com/manasgoyal99/Insurance_Charges_Prediction) | Insurance prediction | Ridge, Lasso |
 
 ---
 
@@ -49,4 +56,4 @@ I'm learning Generative AI and building Machine Learning projects that solve rea
 
 - Email: manasgoyal99@gmail.com
 - LinkedIn: [Manas Goyal](https://www.linkedin.com/in/manas-goyal-08ba4b352/)
-- Portfolio: [Visit My Portfolio](PASTE_YOUR_VERCEL_LINK_HERE)
+- Portfolio: [Visit Website](https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/)
