@@ -17,6 +17,7 @@
 - Gen AI course at Excellence Technology
 - Currently building: Machine Learning projects
 - Currently learning: Deep Learning and Generative AI
+- Portfolio: https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/
 - Email: manasgoyal99@gmail.com
 - LinkedIn: [Manas Goyal](https://www.linkedin.com/in/manas-goyal-08ba4b352/)
 
