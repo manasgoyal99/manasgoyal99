@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h1 align="center">👋 Hi, I'm Manas Goyal</h1>
+<h1 align="center"> Hi, I'm Manas Goyal</h1>
 
 <p align="center">
   <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 - Gen AI course at Excellence Technology
 - Currently building: Machine Learning projects
@@ -28,7 +28,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
@@ -39,7 +39,7 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
@@ -52,7 +52,7 @@
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 - Email: manasgoyal99@gmail.com
 - LinkedIn: [Manas Goyal](https://www.linkedin.com/in/manas-goyal-08ba4b352/)
