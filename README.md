@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
-    <img src="portfolio.png" width="100%" alt="Manas Goyal Portfolio Website"/>
+    <img src="portfolio.png.png" width="100%" alt="Manas Goyal Portfolio Website"/>
   </a>
 </p>
 
