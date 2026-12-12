@@ -1,7 +1,6 @@
 <p align="center">
   <a href="https://my-portfolio-psi-six-yhcrdavfyq.vercel.app/">
-    <img src=<img width="1920" height="1020" alt="portfolio png" src="https://github.com/user-attachments/assets/ef25ac8d-82a0-4fbb-9992-c38aa9bacc7f" />
- width="100%" alt="Manas Goyal Portfolio Website"/>
+    <img src="portfolio.png" width="100%" alt="Manas Goyal Portfolio Website"/>
   </a>
 </p>
 
