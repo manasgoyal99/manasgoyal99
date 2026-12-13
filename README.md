@@ -44,7 +44,7 @@
 | [Movie Recommendation System](https://github.com/manasgoyal99/movie_recommendation_system) | Movie recommendation | K-Means, DBSCAN |
 | [House Price Prediction](https://github.com/manasgoyal99/House-Price-Prediction) | House price prediction | Scikit-learn |
 | [Insurance Charges Prediction](https://github.com/manasgoyal99/Insurance_Charges_Prediction) | Insurance prediction | Ridge, Lasso |
-| [Five Star Hotel Management System]() | Hotel room management, guest bookings, check-in/checkout and automated billing | Python, Flask, SQLite |
+| [Five Star Hotel Management System](https://github.com/manasgoyal99/Five_Star_Hotel) | Hotel room management, guest bookings, check-in/checkout and automated billing | Python, Flask, SQLite |
 ---
 
 ## Let's Connect
