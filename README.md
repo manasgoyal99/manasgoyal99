@@ -39,7 +39,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [AI Voice Studio](https://github.com/manasgoyal99/AI_Voice_Studio) | AI based voice application | Python |
-| [MediQueue](https://github.com/manasgoyal99/mediqueue_project) | Hospital queue management | Flask |
+| [MediQueue Hospital Management System](https://github.com/manasgoyal99/mediqueue_project) |Flask-based hospital management system with patient registration, doctor management, appointment booking, emergency services, room management, billing and discharge management |  Python, Flask, SQLite |
 | [EDA Sales Dashboard](https://github.com/manasgoyal99/EDA-Sales-Dashboard) | Sales data analysis | Pandas |
 | [Movie Recommendation System](https://github.com/manasgoyal99/movie_recommendation_system) | Movie recommendation | K-Means, DBSCAN |
 | [House Price Prediction](https://github.com/manasgoyal99/House-Price-Prediction) | House price prediction | Scikit-learn |
